@@ -1,0 +1,60 @@
+Enter folder path containing files: =======================================================
+   MERKLE TREE - FILE INTEGRITY CHECK
+=======================================================
+Total files found: 6
+
+BEFORE MODIFICATION:
+
+File Hashes (Leaf Nodes):
+  file1.txt: 4a68eaaab4a0b71555dfc9ce130dd818991d3460
+  file2.txt: 9d781958ad163647e5c5e724d534d5d9db7b800d
+  file3.txt: 247aea86e8a2f0213eca71f26917ed8d0fc282fc
+  file4.txt: 1d229271928d3f9e2bb0375bd6ce5db6c6d348d9
+  merkle.py: aa5bec02e3cb6a50ea7b968ab9f54636821eb4ff
+  output.txt: 002413c78e8b0af5a8feef33d4b421f384788acc
+
+Level 1 Hashes:
+  Hash(0,1): 87fdc3fa080e69ee92e6fcb136e621bf3dfc1fc8
+  Hash(2,3): eacd379a8b9acf89c76192117ecbbd79b2138e3b
+  Hash(4,5): 99f685d02a73f472aa4a243facb834c75a2a72d8
+
+Level 2 Hashes:
+  Hash(0,1): 4b9fc7b38ecb812d49133afa6c34906f9cae1389
+  Hash(2,3): 5d1ecf9a905aefe4b3d672a00c47b6abd6435160
+
+Level 3 Hashes:
+  Hash(0,1): 84bb67073077038d83ae469f5cb7ca111fe40463
+
+Top Hash (Original): 84bb67073077038d83ae469f5cb7ca111fe40463
+
+Tampering with file: file1.txt
+
+AFTER MODIFICATION:
+
+File Hashes (Leaf Nodes):
+  file1.txt: 5f03793043766ec9404795f62f6dc1e7e6f5445d
+  file2.txt: 9d781958ad163647e5c5e724d534d5d9db7b800d
+  file3.txt: 247aea86e8a2f0213eca71f26917ed8d0fc282fc
+  file4.txt: 1d229271928d3f9e2bb0375bd6ce5db6c6d348d9
+  merkle.py: aa5bec02e3cb6a50ea7b968ab9f54636821eb4ff
+  output.txt: 002413c78e8b0af5a8feef33d4b421f384788acc
+
+Level 1 Hashes:
+  Hash(0,1): d41625f8dd56e52534368d54452adf11663109f7
+  Hash(2,3): eacd379a8b9acf89c76192117ecbbd79b2138e3b
+  Hash(4,5): 99f685d02a73f472aa4a243facb834c75a2a72d8
+
+Level 2 Hashes:
+  Hash(0,1): 23c19217022722430f0853b086d3a0644c888751
+  Hash(2,3): 5d1ecf9a905aefe4b3d672a00c47b6abd6435160
+
+Level 3 Hashes:
+  Hash(0,1): 8149d964b3a1c7a5815e5b23ddd9dfd1a24054ce
+
+Top Hash (After Tamper): 8149d964b3a1c7a5815e5b23ddd9dfd1a24054ce
+
+=======================================================
+INTEGRITY CHECK FAILED! File was modified.
+=======================================================
+
+File restored to original.
